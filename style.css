@@ -299,3 +299,713 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* EXPERIENCE SECTION */
+
+.experience-container,
+.achievements-container {
+    max-width: 950px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    text-align: left;
+}
+
+.experience-card,
+.achievement-card {
+    background: #111827;
+    border: 1px solid #293044;
+    border-left: 4px solid #a855f7;
+    padding: 28px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.experience-card:hover,
+.achievement-card:hover {
+    transform: translateY(-5px);
+    border-color: #a855f7;
+}
+
+.experience-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.experience-heading h3,
+.achievement-card h3 {
+    color: #c084fc;
+    font-size: 20px;
+}
+
+.experience-heading span {
+    color: #a855f7;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.experience-card h4 {
+    color: white;
+    margin: 12px 0;
+}
+
+.experience-card p,
+.achievement-card p {
+    color: #aaa;
+    line-height: 1.8;
+}
+
+
+
+/* ==================================
+   PROFESSIONAL SECTION HEADINGS
+================================== */
+
+.section {
+    padding: 100px 8%;
+    scroll-margin-top: 80px;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.section-tag {
+    color: #c084fc;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.section-heading h2 span {
+    color: #b56aff;
+}
+
+.section-subtitle {
+    color: #9ca3af;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ==================================
+   EXPERIENCE GRID
+================================== */
+
+.experience-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.experience-card {
+    background: linear-gradient(
+        145deg,
+        #15152a,
+        #0d1120
+    );
+    border: 1px solid #292944;
+    border-radius: 18px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    transition: all 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7;
+    box-shadow: 0 15px 35px rgba(168,85,247,0.12);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.experience-number {
+    font-size: 27px;
+    font-weight: 800;
+    color: #a855f7;
+}
+
+.date-tag {
+    background: rgba(168,85,247,0.13);
+    color: #c084fc;
+    border: 1px solid rgba(168,85,247,0.3);
+    border-radius: 30px;
+    padding: 7px 13px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.experience-card h3 {
+    color: #fff;
+    font-size: 21px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.experience-card h4 {
+    color: #c084fc;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.experience-description {
+    color: #aab0c0;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.work-details {
+    margin-bottom: 24px;
+}
+
+.work-details h5 {
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.work-details ul {
+    padding-left: 19px;
+    color: #aab0c0;
+}
+
+.work-details li {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 7px;
+}
+
+.work-details li::marker {
+    color: #b56aff;
+}
+
+/* TECHNOLOGY TAGS */
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #292944;
+}
+
+.tech-tags span {
+    background: #202039;
+    color: #d8b4fe;
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+/* ==================================
+   ACHIEVEMENTS GRID
+================================== */
+
+.achievement-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.achievement-card {
+    background: linear-gradient(
+        145deg,
+        #17172b,
+        #0d1120
+    );
+    border: 1px solid #292944;
+    border-radius: 17px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 280px;
+    transition: all 0.3s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7;
+    box-shadow: 0 15px 35px rgba(168,85,247,0.12);
+}
+
+.achievement-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.achievement-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: rgba(168,85,247,0.15);
+    color: #c084fc;
+    font-weight: bold;
+}
+
+.achievement-label {
+    color: #c084fc;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.achievement-card h3 {
+    color: #fff;
+    font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.achievement-card h4 {
+    color: #c084fc;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.achievement-card p {
+    color: #aab0c0;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.achievement-footer {
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #292944;
+}
+
+.achievement-footer span {
+    color: #9295a9;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 900px) {
+    .achievement-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .section {
+        padding: 70px 6%;
+    }
+
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-card,
+    .achievement-card {
+        padding: 23px;
+    }
+
+    .experience-card h3 {
+        font-size: 19px;
+    }
+}
+
+
+/* ================================
+   CODING PLATFORMS
+================================ */
+
+.coding-grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.coding-card {
+    background: linear-gradient(145deg, #19172e, #0e1221);
+    border: 1px solid #34304d;
+    border-radius: 18px;
+    padding: 32px 20px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.coding-card:hover {
+    transform: translateY(-8px);
+    border-color: #a855f7;
+    box-shadow: 0 12px 30px rgba(168,85,247,0.15);
+}
+
+.coding-card h3 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.coding-count {
+    font-size: 45px;
+    font-weight: 800;
+    color: #c084fc;
+    margin-bottom: 5px;
+}
+
+.coding-card p {
+    color: #e5e7eb;
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.coding-category {
+    display: inline-block;
+    background: #25203c;
+    color: #c4b5fd;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+/* ================================
+   CERTIFICATIONS
+================================ */
+
+.certification-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.certification-card {
+    background: linear-gradient(145deg, #19172e, #0e1221);
+    border: 1px solid #302d49;
+    border-radius: 16px;
+    padding: 27px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+}
+
+.certification-card:hover {
+    transform: translateY(-6px);
+    border-color: #a855f7;
+    box-shadow: 0 12px 30px rgba(168,85,247,0.13);
+}
+
+.certificate-provider {
+    display: inline-block;
+    width: fit-content;
+    color: #c084fc;
+    background: rgba(168,85,247,0.13);
+    border: 1px solid rgba(168,85,247,0.25);
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.certification-card h3 {
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.certification-card p {
+    color: #aab0c0;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.certificate-type {
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid #302d49;
+    color: #c084fc;
+    font-size: 12px;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media(max-width: 900px) {
+    .certification-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .coding-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 600px) {
+    .certification-grid,
+    .coding-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coding-count {
+        font-size: 38px;
+    }
+}
+
+
+/* ===== EXPERIENCE ALIGNMENT FIX ===== */
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.experience-card {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 30px;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+/* Internship title */
+.experience-card h3,
+.experience-card h4 {
+    text-align: left;
+}
+
+/* Description */
+.experience-description {
+    text-align: left;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+/* Areas of exploration/work */
+.work-details {
+    width: 100%;
+    text-align: left;
+}
+
+.work-details h5 {
+    text-align: left;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+/* Proper bullet alignment */
+.work-details ul {
+    list-style-type: disc;
+    padding-left: 22px;
+    margin: 0;
+    text-align: left;
+}
+
+.work-details li {
+    text-align: left;
+    padding-left: 5px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+/* Consistent bullet spacing */
+.work-details li::marker {
+    color: #b56aff;
+}
+
+/* Technology tags */
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+/* Mobile alignment */
+@media (max-width: 768px) {
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-card {
+        padding: 23px;
+    }
+}
+
+/* ===== TECH LOGO UNIVERSE ===== */
+
+.skills-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.tech-category {
+    max-width: 1050px;
+    margin: 45px auto;
+}
+
+.tech-category h3 {
+    color: #c084fc;
+    font-size: 17px;
+    margin-bottom: 22px;
+    padding-left: 14px;
+    border-left: 3px solid #a855f7;
+}
+
+.tech-wall {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.tech-item {
+    min-width: 0;
+    min-height: 145px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    background: linear-gradient(145deg, #19172e, #0b1020);
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    border-radius: 16px;
+
+    position: relative;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+.tech-item i {
+    font-size: 48px;
+    transition: all 0.35s ease;
+}
+
+.tech-item span {
+    color: #d5d3e5;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.tech-item:hover {
+    transform: translateY(-9px) scale(1.03);
+    border-color: #b56aff;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.2);
+    background: linear-gradient(145deg, #24183c, #11152a);
+}
+
+.tech-item:hover i {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 10px rgba(192,132,252,0.7));
+}
+
+.custom-tech-logo {
+    width: 48px;
+    height: 48px;
+    border: 2px solid #c084fc;
+    border-radius: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 800;
+    color: #d8b4fe;
+    background: rgba(168,85,247,0.1);
+    transition: 0.3s;
+}
+
+.tech-item:hover .custom-tech-logo {
+    transform: rotate(-8deg) scale(1.12);
+    box-shadow: 0 0 15px rgba(168,85,247,0.4);
+}
+
+.tech-footer {
+    text-align: center;
+    margin: 55px 0 15px;
+    color: #c084fc;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.tech-glow {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #a855f7;
+    border-radius: 50%;
+    margin-right: 10px;
+    box-shadow: 0 0 12px #a855f7;
+}
+
+/* Responsive layout */
+
+@media(max-width: 800px) {
+    .tech-wall {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 500px) {
+    .tech-wall {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tech-item {
+        min-height: 125px;
+    }
+}
+
+
